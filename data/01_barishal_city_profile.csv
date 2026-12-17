@@ -1,0 +1,5 @@
+year,geography,population,area_sq_km,households,wards,density_per_sq_km,data_reliability,source,source_url,access_date
+1991,Barishal City Corporation,239951,,,,,actual,"Bangladesh Bureau of Statistics, Population and Housing Census (via CityPopulation)",http://citypopulation.de/en/bangladesh/barisal/admin/0650__barishal/,2026-12-17
+2001,Barishal City Corporation,276921,,,,,actual,"Bangladesh Bureau of Statistics, Population and Housing Census (via CityPopulation)",http://citypopulation.de/en/bangladesh/barisal/admin/0650__barishal/,2026-12-17
+2011,Barishal City Corporation,328278,,,,,actual,"Bangladesh Bureau of Statistics, Population and Housing Census (via CityPopulation)",http://citypopulation.de/en/bangladesh/barisal/admin/0650__barishal/,2026-12-17
+2022,Barishal City Corporation,419484,58.05,105200,30,7226,actual,"Bangladesh Bureau of Statistics, Population and Housing Census (via CityPopulation)",http://citypopulation.de/en/bangladesh/barisal/admin/0650__barishal/,2026-12-17
